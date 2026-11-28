@@ -2,7 +2,9 @@
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/KrAzad0/tiny-llm/blob/main/tiny-llm-from-scratch.ipynb)
 
-This project trains a small, GPT-style language model from random weights on a CPU. It includes an original dataset of observatory field notes and a trained checkpoint you can use immediately. The model learns the style of the notes, and its continuations can misspell words, repeat phrases, or cut off mid-sentence.
+The Colab notebook trains a word-and-punctuation Transformer on synthetic observatory field notes. Run all cells to generate a new note on a CPU.
+
+The command-line demo trains a small, GPT-style language model from random weights on a CPU. It includes an original dataset of observatory field notes and a trained checkpoint you can use immediately. The model learns the style of the notes, and its continuations can misspell words, repeat phrases, or cut off mid-sentence.
 
 ## Run it
 
